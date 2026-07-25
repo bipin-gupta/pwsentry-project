@@ -1,4 +1,4 @@
-"""Password strength analysis: a handful of simple, explainable heuristics.
+""". Password strength analysis: a handful of simple, explainable heuristics.
 
 Deliberately not entropy-only or ML-based - every point deducted maps to
 one plain-English reason a user (or a code reviewer) can act on.
